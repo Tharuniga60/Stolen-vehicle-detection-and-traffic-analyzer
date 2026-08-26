@@ -258,16 +258,3 @@ If CUDA-enabled GPU is available, install torch and ultralytics versions compati
   - [SQLite Browser](https://sqlitebrowser.org/)
   - [Python OpenCV](https://opencv.org/)
 
------
-
-### License
-
-This project is licensed under the [MIT License](https://www.google.com/search?q=./LICENSE) © 2025 Vidzai Digital.
-
------
-
-### 🌐 Project Vision
-
-*ANPR-ATCC aims to revolutionize intelligent traffic monitoring by merging AI-powered vision, automation, and real-time analytics into one unified platform — contributing toward smarter, safer, and more efficient cities.*
-
------
